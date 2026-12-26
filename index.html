@@ -1,127 +1,136 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MANGANEX | AI + Space Intelligence for Manganese</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div class="app">
-    <header class="topbar">
-      <div class="brand">
-        <div class="brand-mark">Mn</div>
-        <div>
-          <h1>MANGANEX</h1>
-          <span>AI • GIS • SPACE INTELLIGENCE</span>
-        </div>
-      </div>
-      <div class="status"><span class="pulse"></span> SYSTEM ONLINE</div>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2 class="logo">MyPortfolio</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <main class="layout">
-      <aside class="sidebar">
-        <div class="project-card">
-          <div class="eyebrow">SIH 2026 • MINERAL INTELLIGENCE</div>
-          <h2>Manganese Prospectivity Platform</h2>
-          <p>AI/ML-assisted GIS dashboard for identifying high-potential manganese zones and supporting production planning.</p>
+    <!-- Home Section -->
+    <section id="home" class="home">
+
+        <div class="home-content">
+            <h3>Hello, I'm</h3>
+
+            <h1>Your Name</h1>
+
+            <h2>Computer Engineering Student</h2>
+
+            <p>
+                Welcome to my personal portfolio!
+                I am passionate about technology,
+                programming and learning new things.
+            </p>
+
+            <a href="#about" class="btn">Explore More</a>
         </div>
 
-        <div class="section-title">MAP LAYERS</div>
-        <label class="layer"><input type="checkbox" id="prospectLayer" checked><span class="dot orange"></span> AI Prospectivity</label>
-        <label class="layer"><input type="checkbox" id="geologyLayer" checked><span class="dot purple"></span> Geological Zones</label>
-        <label class="layer"><input type="checkbox" id="infraLayer" checked><span class="dot blue"></span> Mining Infrastructure</label>
-        <label class="layer"><input type="checkbox" id="satelliteLayer"><span class="dot green"></span> Satellite View</label>
-
-        <div class="section-title">AI FILTER</div>
-        <label class="range-label">Minimum prospectivity <b id="scoreValue">60%</b></label>
-        <input type="range" min="0" max="100" value="60" id="scoreRange">
-
-        <div class="legend">
-          <div><span class="legend-box high"></span> High potential ≥ 80%</div>
-          <div><span class="legend-box med"></span> Medium 60–79%</div>
-          <div><span class="legend-box low"></span> Low &lt; 60%</div>
+        <div class="profile">
+            <img src="https://via.placeholder.com/250"
+                 alt="My Profile Photo">
         </div>
 
-        <button class="primary-btn" id="analyzeBtn">⚡ RUN AI ANALYSIS</button>
-        <button class="secondary-btn" id="locateBtn">⌖ FOCUS ON STUDY AREA</button>
+    </section>
 
-        <div class="disclaimer">
-          <b>Prototype data</b><br>
-          The displayed prospectivity points are illustrative demo data for the SIH prototype. They are not verified mineral reserves or geological survey results.
-        </div>
-      </aside>
+    <!-- About Section -->
+    <section id="about" class="about">
 
-      <section class="content">
-        <div class="hero">
-          <div>
-            <div class="eyebrow">SPACE-ENABLED MINERAL EXPLORATION</div>
-            <h2>Discover where manganese <span>may be hiding.</span></h2>
-            <p>Combine satellite indicators, geology, terrain and infrastructure into one decision-support map.</p>
-          </div>
-          <div class="kpis">
-            <div class="kpi"><b id="zoneCount">06</b><span>Prospective zones</span></div>
-            <div class="kpi"><b>72%</b><span>Model confidence*</span></div>
-            <div class="kpi"><b>1.8 Mt</b><span>Illustrative gap</span></div>
-          </div>
-        </div>
+        <h1>About Me</h1>
 
-        <div class="map-shell">
-          <div id="map"></div>
-          <div class="map-overlay top-left">
-            <div class="map-title">Manganese Prospectivity Map</div>
-            <div class="map-subtitle">Odisha–Central India • demonstration view</div>
-          </div>
-          <div class="map-overlay map-tools">
-            <button id="zoomIn">+</button><button id="zoomOut">−</button>
-          </div>
-          <div class="map-overlay bottom-left">
-            <span class="scale-dot"></span> AI prospectivity overlay
-          </div>
-        </div>
+        <p>
+            My name is Your Name. I am a Computer Engineering
+            student who is interested in technology,
+            programming and innovation.
 
-        <div class="bottom-grid">
-          <section class="panel">
-            <div class="panel-head">
-              <div><div class="eyebrow">AI/ML OUTPUT</div><h3>Priority Exploration Zones</h3></div>
-              <button class="small-btn" id="sortBtn">Sort by score ↕</button>
+            I enjoy learning new skills, solving problems
+            and working on creative projects.
+            My goal is to become a skilled engineer
+            and build useful technological solutions.
+        </p>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+
+        <h1>My Skills</h1>
+
+        <div class="skill-container">
+
+            <div class="skill">
+                <h3>HTML</h3>
+                <div class="progress">
+                    <div class="progress-bar html"></div>
+                </div>
             </div>
-            <div id="zoneList" class="zone-list"></div>
-          </section>
 
-          <section class="panel">
-            <div class="panel-head">
-              <div><div class="eyebrow">SUPPLY INTELLIGENCE</div><h3>Production Shortfall</h3></div>
+            <div class="skill">
+                <h3>CSS</h3>
+                <div class="progress">
+                    <div class="progress-bar css"></div>
+                </div>
             </div>
-            <div class="chart">
-              <div class="bar-row"><span>2024</span><div><i style="width:64%"></i></div><b>1.1 Mt</b></div>
-              <div class="bar-row"><span>2025</span><div><i style="width:76%"></i></div><b>1.3 Mt</b></div>
-              <div class="bar-row"><span>2026</span><div><i style="width:86%"></i></div><b>1.5 Mt</b></div>
-              <div class="bar-row target"><span>Target</span><div><i style="width:100%"></i></div><b>1.8 Mt</b></div>
+
+            <div class="skill">
+                <h3>C Programming</h3>
+                <div class="progress">
+                    <div class="progress-bar c"></div>
+                </div>
             </div>
-            <p class="chart-note">Illustrative planning values — replace with official production/demand datasets before deployment.</p>
-          </section>
-        </div>
-      </section>
-    </main>
 
-    <div id="modal" class="modal hidden">
-      <div class="modal-card">
-        <button class="close" id="closeModal">×</button>
-        <div class="eyebrow">AI ANALYSIS COMPLETE</div>
-        <h2>Exploration priority updated</h2>
-        <p id="analysisText"></p>
-        <div class="result-grid">
-          <div><b id="resultZones">0</b><span>zones above threshold</span></div>
-          <div><b>4</b><span>data layers combined</span></div>
-          <div><b>72%</b><span>demo confidence</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
+            <div class="skill">
+                <h3>C++</h3>
+                <div class="progress">
+                    <div class="progress-bar cpp"></div>
+                </div>
+            </div>
 
-  <script src="config.js"></script>
-  <script src="script.js"></script>
-  <script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&callback=initMap"></script>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+
+        <h1>Contact Me</h1>
+
+        <p>Email: yourmail@gmail.com</p>
+
+        <p>Phone: +91 XXXXXXXXXX</p>
+
+        <p>Location: Odisha, India</p>
+
+        <a href="mailto:yourmail@gmail.com" class="btn">
+            Send Me an Email
+        </a>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Your Name | All Rights Reserved</p>
+    </footer>
+
 </body>
 </html>
+
